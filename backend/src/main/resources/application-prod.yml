@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: ${DATASOURCE_URL:jdbc:postgresql://localhost:5432/budget}
+    username: ${DATASOURCE_USERNAME:budget}
+    password: ${DATASOURCE_PASSWORD:budget}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
